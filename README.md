@@ -1,2 +1,2 @@
 # SOD
-Script
+-- this script its my work
